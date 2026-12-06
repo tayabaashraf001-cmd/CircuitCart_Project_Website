@@ -2,6 +2,11 @@
 
 A static, responsive four-page e-commerce demo for an imaginary maker-electronics store.
 
+## Project Members
+- Tayyaba Ashraf — 26F-0625
+- Tayyaba Shakeel — 26F-0601
+- Sania Khurram — 26F-0592
+
 ## Pages
 - `index.html` - Home / landing page with UNO R3 featured product
 - `products.html` - Product catalog with eight product cards
