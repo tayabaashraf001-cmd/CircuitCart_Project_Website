@@ -39,5 +39,3 @@ Each page has its own CSS file as required:
 - Sample prices and contact details are fictional demonstration content.
 - Product names describe common development-board families; this demo store is fictional and is not presented as an official manufacturer store.
 
-## Suggested viva explanation
-The website uses semantic HTML for page structure and separate CSS files for page-specific styling. CSS Grid and Flexbox create layouts, media queries make the pages responsive, and SVG images provide scalable product illustrations. No JavaScript is used, in line with the HTML/CSS-only requirement.
